@@ -1,0 +1,47 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.env.txt
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Frontend
+node_modules/
+dist/
+build/
+.vite/
+
+# Database and backups
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.bak
+
+# User uploaded documents
+storage/
+uploads/
+
+# Backup folders
+frontend_backup/
+backend_backup/
+*.zip
+
+# Logs
+*.log
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
